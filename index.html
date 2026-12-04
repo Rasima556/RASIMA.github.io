@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+      Christmas Coffee — Снежная чашка
+    </title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="header" id="home">
+      <a class="logo" href="#home">
+        ❄ Christmas Coffee
+      </a>
+      <button class="menu-toggle" id="menuToggle">
+      </button>
+      <nav id="nav">
+        <a href="#home">
+          Главная
+        </a>
+        <a href="#welcome">
+          О кофейне
+        </a>
+        <a href="#menu">
+          Меню
+        </a>
+        <a href="#reviews">
+          Отзывы
+        </a>
+        <a href="#contacts">
+          Контакты
+        </a>
+      </nav>
+      <a class="header-btn" href="#contacts">
+        Забронировать
+      </a>
+    </header>
+    <main>
+      <section class="hero">
+        <div>
+          <p class="eyebrow">
+            ВРЕМЯ МАЛЕНЬКИХ ЧУДЕС
+          </p>
+          <h1>
+            Почувствуй
+            <br>
+            магию
+            <span>
+              Рождества
+            </span>
+          </h1>
+          <p class="hero-text">
+            Ароматный кофе, тёплые десерты и атмосфера, в которой хочется остаться подольше.
+          </p>
+          <a class="btn red" href="#menu">
+            Посмотреть меню
+          </a>
+        </div>
+        <div class="hero-image">
+          <img src="https://images.unsplash.com/photo-1524240485266-07dd6863d4ae?auto=format&fit=crop&w=900&q=85" alt="Чашка кофе">
+          <div class="note">
+            С любовью и корицей ♡
+          </div>
+        </div>
+      </section>
+      <section class="welcome section" id="welcome">
+        <p class="eyebrow">
+          ДОБРО ПОЖАЛОВАТЬ
+        </p>
+        <h2>
+          Здесь начинается
+          <span>
+            уют
+          </span>
+        </h2>
+        <p>
+          В нашей кофейне каждый напиток приготовлен с заботой. Загляни к нам, чтобы согреться, отдохнуть и почувствовать настоящее праздничное настроение.
+        </p>
+      </section>
+      <section class="section beige">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">
+              ВЫБИРАЙ ЛЮБИМОЕ
+            </p>
+            <h2>
+              Наше меню
+            </h2>
+          </div>
+          <p>
+            Вкусные моменты этой зимы
+          </p>
+        </div>
+        <div class="categories">
+          <a href="#coffee">
+            <b>
+              ☕
+            </b>
+            <h3>
+              Кофе
+            </h3>
+            <small>
+              Любимая классика
+            </small>
+          </a>
+          <a href="#chocolate">
+            <b>
+              🍫
+            </b>
+            <h3>
+              Шоколад
+            </h3>
+            <small>
+              Для сладкого настроения
+            </small>
+          </a>
+          <a href="#dessert">
+            <b>
+              🍪
+            </b>
+            <h3>
+              Десерты
+            </h3>
+            <small>
+              Маленькое удовольствие
+            </small>
+          </a>
+          <a href="#tea">
+            <b>
+              🍵
+            </b>
+            <h3>
+              Чай
+            </h3>
+            <small>
+              Тепло в каждой чашке
+            </small>
+          </a>
+        </div>
+      </section>
+      <section class="section" id="menu">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">
+              СЕЗОННОЕ ПРЕДЛОЖЕНИЕ
+            </p>
+            <h2>
+              Зимние напитки
+            </h2>
+          </div>
+          <p>
+            Попробуй новогодние новинки
+          </p>
+        </div>
+        <div class="products">
+          <article class="product" id="coffee">
+            <img src="https://images.unsplash.com/photo-1524240485266-07dd6863d4ae?auto=format&fit=crop&w=800&q=85" alt="Капучино">
+            <div>
+              <h3>
+                Пряный капучино
+              </h3>
+              <p>
+                Эспрессо, молоко, корица и нежная пенка.
+              </p>
+              <strong>
+                1 500 ₸
+              </strong>
+              <button class="order" data-product="Пряный капучино">
+                Заказать
+              </button>
+            </div>
+          </article>
+          <article class="product" id="chocolate">
+            <img src="https://images.unsplash.com/photo-1700488629510-bf60790ff9fc?auto=format&fit=crop&w=800&q=85" alt="Шоколад">
+            <div>
+              <h3>
+                Горячий шоколад
+              </h3>
+              <p>
+                Густой шоколад с маршмеллоу и сливками.
+              </p>
+              <strong>
+                1 700 ₸
+              </strong>
+              <button class="order" data-product="Горячий шоколад">
+                Заказать
+              </button>
+            </div>
+          </article>
+          <article class="product" id="tea">
+            <img src="https://images.unsplash.com/photo-1682530017002-326337de624b?auto=format&fit=crop&w=800&q=85" alt="Чай">
+            <div>
+              <h3>
+                Зимний чай
+              </h3>
+              <p>
+                Ароматный чай с цитрусами и пряностями.
+              </p>
+              <strong>
+                1 200 ₸
+              </strong>
+              <button class="order" data-product="Зимний чай">
+                Заказать
+              </button>
+            </div>
+          </article>
+          <article class="product" id="dessert">
+            <img src="https://images.unsplash.com/photo-1694632288834-17d86b340745?auto=format&fit=crop&w=800&q=85" alt="Выпечка">
+            <div>
+              <h3>
+                Булочка с корицей
+              </h3>
+              <p>
+                Нежная выпечка с корицей и сахарной глазурью.
+              </p>
+              <strong>
+                1 300 ₸
+              </strong>
+              <button class="order" data-product="Булочка с корицей">
+                Заказать
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="sweet section">
+        <img src="https://images.unsplash.com/photo-1461009312844-e80697a81cc7?auto=format&fit=crop&w=900&q=85" alt="Кофе">
+        <div>
+          <p class="eyebrow">
+            ЧТО-НИБУДЬ СЛАДКОЕ?
+          </p>
+          <h2>
+            Праздник
+            <br>
+            в каждом
+            <span>
+              кусочке
+            </span>
+          </h2>
+          <p>
+            Имбирное печенье, нежные круассаны и праздничные десерты — идеальное дополнение к любимому напитку.
+          </p>
+          <a class="btn red" href="#contacts">
+            Забронировать столик
+          </a>
+        </div>
+      </section>
+      <section class="about section">
+        <p class="eyebrow">
+          НЕМНОГО О НАС
+        </p>
+        <h2>
+          Больше, чем просто кофе
+        </h2>
+        <p>
+          Christmas Coffee — место встреч, приятных разговоров и маленьких радостей. Мы верим, что хорошая чашка кофе способна сделать даже холодный зимний день теплее.
+        </p>
+        <div class="features">
+          <div>
+            <b>
+              100%
+            </b>
+            <small>
+              Уютная атмосфера
+            </small>
+          </div>
+          <div>
+            <b>
+              ☕
+            </b>
+            <small>
+              Кофе с заботой
+            </small>
+          </div>
+          <div>
+            <b>
+              ♡
+            </b>
+            <small>
+              Сделано с любовью
+            </small>
+          </div>
+        </div>
+      </section>
+      <section class="section reviews" id="reviews">
+        <p class="eyebrow">
+          МНЕНИЕ НАШИХ ГОСТЕЙ
+        </p>
+        <h2>
+          Ваши впечатления важны для нас
+        </h2>
+        <p class="muted">
+          Поделитесь своими эмоциями после посещения Christmas Coffee.
+        </p>
+        <div class="rating">
+          <strong id="average">
+            —
+          </strong>
+          <div id="averageStars">
+            ☆☆☆☆☆
+          </div>
+          <small id="count">
+            Пока нет отзывов
+          </small>
+        </div>
+        <form id="reviewForm" class="form">
+          <h3>
+            Оставить отзыв
+          </h3>
+          <label>
+            Ваша оценка
+          </label>
+          <div class="star-picker" id="starPicker">
+            <button type="button" data-value="1">
+              ★
+            </button>
+            <button type="button" data-value="2">
+              ★
+            </button>
+            <button type="button" data-value="3">
+              ★
+            </button>
+            <button type="button" data-value="4">
+              ★
+            </button>
+            <button type="button" data-value="5">
+              ★
+            </button>
+          </div>
+          <label for="reviewName">
+            Ваше имя
+          </label>
+          <input id="reviewName" required maxlength="40" placeholder="Как вас зовут?">
+          <label for="reviewMessage">
+            Ваш отзыв
+          </label>
+          <textarea id="reviewMessage" required maxlength="500" placeholder="Расскажите о своих впечатлениях...">
+          </textarea>
+          <button class="btn green" type="submit">
+            Опубликовать отзыв
+          </button>
+          <small class="hint">
+            Отзывы сохраняются в этом браузере. Для общих отзывов нужна база данных.
+          </small>
+        </form>
+        <div id="reviewsList">
+        </div>
+      </section>
+      <section class="contacts section beige" id="contacts">
+        <div>
+          <p class="eyebrow">
+            БУДЕМ РАДЫ ВСТРЕЧЕ
+          </p>
+          <h2>
+            Загляни на
+            <br>
+            чашечку кофе!
+          </h2>
+          <p>
+            Оставь сообщение, и мы с удовольствием свяжемся с тобой.
+          </p>
+          <p>
+            📍 Костанай, Казахстан
+          </p>
+          <p>
+             Каждый день: 09:00–22:00
+          </p>
+        </div>
+        <form id="bookingForm" class="form">
+          <label for="bookingName">
+            Твоё имя
+          </label>
+          <input id="bookingName" required placeholder="Как тебя зовут?">
+          <label for="bookingPhone">
+            Телефон
+          </label>
+          <input id="bookingPhone" type="tel" required placeholder="+7 (___) ___-__-__">
+          <label for="bookingMessage">
+            Сообщение
+          </label>
+          <textarea id="bookingMessage" placeholder="Напиши нам...">
+          </textarea>
+          <button class="btn red" type="submit">
+            Отправить
+          </button>
+          <small class="hint" id="bookingHint">
+            Демонстрационная форма — для реальной отправки подключается почта или сервер.
+          </small>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <h3>
+        ☕ Christmas Coffee
+      </h3>
+      <p>
+        С любовью и щепоткой волшебства
+      </p>
+      <small>
+        © 2026 Christmas Coffee
+      </small>
+    </footer>
+    <script src="script.js">
+    </script>
+  </body>
+</html>
